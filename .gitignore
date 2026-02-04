@@ -1,0 +1,12 @@
+# Ignore Visual Studio temporary folders
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Ignore user-specific settings
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore Test Results
+TestResults/
